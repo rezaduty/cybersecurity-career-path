@@ -64,6 +64,7 @@ AU$50K <= AU$59,990 <= AU$77K
 
 # Interview Questions
  * https://www.reddit.com/r/AskNetsec/comments/3p2m3i/soc_analyst_interview_questions/
+ * https://infosecjobs.io/interview-questions/soc-analyst
 
 
 # Training Resources

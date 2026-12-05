@@ -69,6 +69,7 @@ AU$78K <= AU$108,990 <= AU$191K
 # Interview Questions
  * https://resources.infosecinstitute.com/top-30-incident-responder-interview-questions-and-answers-for-2019/#gref
  * https://medium.com/@aubsec/dfir-interivew-questions-68ec48ea570f
+ * https://infosecjobs.io/interview-questions/incident-responder
 
 
 # Training Resources
